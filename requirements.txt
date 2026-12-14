@@ -1,0 +1,6 @@
+httpx==0.29.0
+beautifulsoup4==4.15.0
+pydantic==2.14.4
+selenium==4.54.0
+pytest==9.2.0
+truststore==0.10.5
